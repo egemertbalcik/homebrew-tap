@@ -6,6 +6,6 @@
 brew install --cask egemertbalcik/tap/ledge
 ```
 
-Needs a MacBook with a notch and macOS 26 or later. Ledge updates itself with Sparkle after that.
+Needs a MacBook with a notch and macOS 15 or later. Ledge updates itself with Sparkle after that.
 
 Source: https://github.com/egemertbalcik/Ledge
