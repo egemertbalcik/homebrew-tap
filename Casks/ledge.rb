@@ -1,6 +1,6 @@
 cask "ledge" do
-  version "1.3.1"
-  sha256 "7f57b9d6f3b675e12d62767f7b9cfc100fcc76bd4e87118a519a2fb2d746832b"
+  version "1.4.0"
+  sha256 "efa49dcb32a533aca5adbbe369c071ac97f5662474798d6ca074a22c1901397e"
 
   url "https://github.com/egemertbalcik/Ledge/releases/download/v#{version}/Ledge-#{version}.dmg"
   name "Ledge"
